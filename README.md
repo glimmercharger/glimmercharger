@@ -8,7 +8,7 @@ I work at [Hack Club](https://hackclub.com/)
 
 ![](https://github-readme-stats.hackclub.dev/api/wakatime?username=18256&api_domain=hackatime.hackclub.com&theme=darcula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8) 
 
-![Hack Club button](assets/hackclub.png) ![GitHub button](assets/github.png) ![Rainbow button](assets/button25.gif) ![MLM button](assets/mlm.png)
+![](assets/hackclub.png) ![](assets/github.png) ![](assets/button25.gif) ![](assets/mlm.png)
 
 
 <!--
