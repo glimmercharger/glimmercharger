@@ -6,15 +6,6 @@ I work at [Hack Club](https://hackclub.com/)
 
 ###### I assume I'm alive...
 
-## Fun Fact 📚
-My favourite TV show is probably [Heartstopper on Netflix](https://www.netflix.com/gb/title/81059939)
-
-## What I’m Developing Now 💻
-
-idk atp
-
-Coding languages I have been working on:
-
 ![](https://github-readme-stats.hackclub.dev/api/wakatime?username=18256&api_domain=hackatime.hackclub.com&theme=darcula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8) 
 
 <!--
