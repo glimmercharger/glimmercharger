@@ -8,6 +8,8 @@ I work at [Hack Club](https://hackclub.com/)
 
 ![](https://github-readme-stats.hackclub.dev/api/wakatime?username=18256&api_domain=hackatime.hackclub.com&theme=darcula&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8) 
 
+![Rainbow button](assets/button25.gif) ![GitHub button](assets/github.png) ![Hack Club button](assets/hackclub.png) ![MLM button](assets/mlm.png)
+
 <!--
 **glimmercharger/glimmercharger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
